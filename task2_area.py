@@ -1,3 +1,5 @@
+import math
+
 figure=input("введите фигуру ")
 figure=figure.strip()
 figure=figure.lower()
@@ -35,6 +37,12 @@ elif figure=="треугольник" :
         else:
             print("значения равны нулю или меньше нуля")         
 elif figure == "круг":
-    pass
-else :
-    print("неизвестная фигура")   
+    r=float(input("r="))
+    if r>0:
+        s =math.pi*r*r
+        print(f"площадь круга с радиусом {r}={s:.2f}")      
+    else :
+        print("радиус должен быть больше нуля")   
+else:
+    print("фигура не известна")
+    
